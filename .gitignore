@@ -1,0 +1,26 @@
+# --- Unity generated (never commit) ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Aa]rtifacts/
+UserSettings/
+MemoryCaptures/
+.crash/
+
+# --- IDE/OS junk ---
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.suo
+.DS_Store
+Thumbs.db
+
+# חשוב: משאירים מעקב על Assets/, ProjectSettings/, Packages/
+# (אל תוסיף חוקים שמתעלמים מהתיקיות הללו)
